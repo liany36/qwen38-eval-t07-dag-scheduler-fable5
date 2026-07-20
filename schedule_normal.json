@@ -1,0 +1,47 @@
+{
+  "tasks": [
+    {
+      "id": "design",
+      "start": 0,
+      "finish": 3,
+      "worker": 0
+    },
+    {
+      "id": "backend",
+      "start": 3,
+      "finish": 7,
+      "worker": 1
+    },
+    {
+      "id": "frontend",
+      "start": 3,
+      "finish": 8,
+      "worker": 0
+    },
+    {
+      "id": "release",
+      "start": 8,
+      "finish": 10,
+      "worker": 0
+    }
+  ],
+  "makespan": 10,
+  "critical_path": [
+    "design",
+    "frontend",
+    "release"
+  ],
+  "utilization": [
+    {
+      "worker": 0,
+      "busy": 10,
+      "utilization": 1.0
+    },
+    {
+      "worker": 1,
+      "busy": 4,
+      "utilization": 0.4
+    }
+  ],
+  "max_parallelism": 2
+}

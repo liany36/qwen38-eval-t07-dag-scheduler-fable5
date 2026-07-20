@@ -1,0 +1,6 @@
+{
+  "max_workers": 1,
+  "tasks": [
+    {"id": "loop", "duration": 1, "depends_on": ["loop"]}
+  ]
+}

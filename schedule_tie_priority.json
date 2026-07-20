@@ -1,0 +1,35 @@
+{
+  "tasks": [
+    {
+      "id": "alpha",
+      "start": 0,
+      "finish": 2,
+      "worker": 0
+    },
+    {
+      "id": "beta",
+      "start": 2,
+      "finish": 4,
+      "worker": 0
+    },
+    {
+      "id": "merge",
+      "start": 4,
+      "finish": 5,
+      "worker": 0
+    }
+  ],
+  "makespan": 5,
+  "critical_path": [
+    "alpha",
+    "merge"
+  ],
+  "utilization": [
+    {
+      "worker": 0,
+      "busy": 5,
+      "utilization": 1.0
+    }
+  ],
+  "max_parallelism": 1
+}

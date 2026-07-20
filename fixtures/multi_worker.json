@@ -1,0 +1,11 @@
+{
+  "max_workers": 3,
+  "tasks": [
+    {"id": "setup", "duration": 2, "depends_on": []},
+    {"id": "api", "duration": 6, "depends_on": ["setup"]},
+    {"id": "ui", "duration": 5, "depends_on": ["setup"]},
+    {"id": "docs", "duration": 3, "depends_on": ["setup"]},
+    {"id": "qa", "duration": 4, "depends_on": ["api", "ui"]},
+    {"id": "ship", "duration": 1, "depends_on": ["qa", "docs"]}
+  ]
+}

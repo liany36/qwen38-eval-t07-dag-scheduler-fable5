@@ -1,0 +1,65 @@
+{
+  "tasks": [
+    {
+      "id": "setup",
+      "start": 0,
+      "finish": 2,
+      "worker": 0
+    },
+    {
+      "id": "api",
+      "start": 2,
+      "finish": 8,
+      "worker": 0
+    },
+    {
+      "id": "docs",
+      "start": 2,
+      "finish": 5,
+      "worker": 2
+    },
+    {
+      "id": "ui",
+      "start": 2,
+      "finish": 7,
+      "worker": 1
+    },
+    {
+      "id": "qa",
+      "start": 8,
+      "finish": 12,
+      "worker": 0
+    },
+    {
+      "id": "ship",
+      "start": 12,
+      "finish": 13,
+      "worker": 0
+    }
+  ],
+  "makespan": 13,
+  "critical_path": [
+    "setup",
+    "api",
+    "qa",
+    "ship"
+  ],
+  "utilization": [
+    {
+      "worker": 0,
+      "busy": 13,
+      "utilization": 1.0
+    },
+    {
+      "worker": 1,
+      "busy": 5,
+      "utilization": 0.384615
+    },
+    {
+      "worker": 2,
+      "busy": 3,
+      "utilization": 0.230769
+    }
+  ],
+  "max_parallelism": 3
+}

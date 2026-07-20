@@ -1,0 +1,9 @@
+{
+  "max_workers": 2,
+  "tasks": [
+    {"id": "design", "duration": 3, "depends_on": []},
+    {"id": "frontend", "duration": 5, "depends_on": ["design"]},
+    {"id": "backend", "duration": 4, "depends_on": ["design"]},
+    {"id": "release", "duration": 2, "depends_on": ["frontend", "backend"]}
+  ]
+}

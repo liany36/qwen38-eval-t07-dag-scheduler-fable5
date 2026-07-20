@@ -1,0 +1,8 @@
+{
+  "max_workers": 1,
+  "tasks": [
+    {"id": "beta", "duration": 2, "depends_on": []},
+    {"id": "alpha", "duration": 2, "depends_on": []},
+    {"id": "merge", "duration": 1, "depends_on": ["alpha", "beta"]}
+  ]
+}

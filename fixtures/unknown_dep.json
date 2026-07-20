@@ -1,0 +1,7 @@
+{
+  "max_workers": 2,
+  "tasks": [
+    {"id": "build", "duration": 3, "depends_on": []},
+    {"id": "deploy", "duration": 2, "depends_on": ["build", "ghost"]}
+  ]
+}
